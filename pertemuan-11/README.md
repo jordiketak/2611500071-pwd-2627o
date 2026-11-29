@@ -6,3 +6,4 @@ pada P11, yang saya lakukan adalah:
 2. menyiapkan direktori pertemuan 11 dan menjalankan Apache serta MySQL lewat Laragon, dimana file sudah lengkap dan halaman P11 bisa dibuka di browser.
 3. memeriksa database db_pwd_2611500071 dan tabel tbl_kontak_2611500071 di phpMyAdmin, dimana tabel memiliki 9 kolom (id, nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan) dan datanya bisa ditampilkan.
 4. membuat berkas koneksi.php di folder pertemuan-11, sejajar dengan index.php.
+5. menentukan parameter koneksi di koneksi.php, yaitu host localhost, username root, password kosong, dan database db_pwd_2611500071.
