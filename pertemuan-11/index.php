@@ -4,6 +4,9 @@
 include("fungsi.php");
 require_once("koneksi.php"); #P11
 
+// P11: Mengambil data kontak dari basis data menggunakan operasi READ.
+$sql = "SELECT * FROM tbl_kontak_2611500071";
+
 echo "<p>hai disana</p>";
 echo "<script>alert('hai')</script>";
 echo bersihkan("<p>hai disana</p>");
