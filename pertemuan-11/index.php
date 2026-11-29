@@ -1,7 +1,8 @@
 <?php
-session_start();
+#session_start();
 
 include("fungsi.php");
+require_once("koneksi.php"); #P11
 
 echo "<p>hai disana</p>";
 echo "<script>alert('hai')</script>";
