@@ -12,3 +12,4 @@ pada P11, yang saya lakukan adalah:
 8. menguji koneksi dengan file sementara uji_koneksi.php, hasilnya muncul "Koneksi ke basis data berhasil." Setelah itu file ujinya saya hapus.
 9. menguji koneksi gagal dengan mengganti database menjadi db_tidak_tersedia, hasilnya muncul "Koneksi ke basis data gagal." Setelah nama database dikembalikan, pesan gagal sudah hilang.
 10. memeriksa kembali hasil tahap koneksi, koneksi.php memakai MySQLi dengan nama database yang benar, uji berhasil dan uji gagal sudah dilakukan, dan file uji_koneksi.php sudah dihapus.
+11. menyiapkan pemuatan koneksi.php menggunakan require_once(), file koneksi.php sudah satu folder dengan index.php.
