@@ -22,3 +22,4 @@ pada P11, yang saya lakukan adalah:
 18. menambahkan pengecekan kueri dan mengujinya dengan nama tabel yang salah, muncul "Kueri SELECT gagal dijalankan." Setelah nama tabel dikembalikan, halaman normal lagi.
 19. mengambil hasil kueri menggunakan mysqli_fetch_assoc() dengan perulangan while, lalu menyimpannya ke array $dataKontak.
 20. memeriksa hasil pengambilan data dengan var_dump(), muncul 1 data kontak dengan 9 kolom sesuai tabel. Setelah itu kode pengujiannya saya hapus.
+21. menampilkan data kontak dari database menggunakan foreach, bersihkan(), dan nl2br(). Saat ada data, datanya tampil. Saat tabel dikosongkan muncul "Belum ada data kontak yang tersimpan." Setelah itu datanya saya isi lagi.

@@ -289,41 +289,31 @@ switch ($programStudi) {
 				<p class="form-feedback" data-form-feedback aria-live="polite"></p>
 			</form>
 
-			<?php if (isset($_SESSION["form_data"])): ?>
-    <?php
-        $d = $_SESSION["form_data"];
-
-        // Label yang akan ditampilkan (urutan sesuai keinginan Anda)
-        $label = [
-            "nama"         => "Nama Lengkap",
-            "email"        => "Email",
-            "semester"     => "Semester",
-            "tanggal"      => "Tanggal Kunjungan",
-            "jenis_pesan"  => "Jenis Pesan",
-            "prodi"        => "Program Studi",
-            "pesan"        => "Pesan",
-        ];
-    ?>
-    <article id="hasilKontak" class="submission-result" aria-live="polite">
-        <h3>Data Formulir yang Dikirim</h3>
-
-        <?php foreach ($label as $key => $judul): ?>
-            <?php
-                $nilai = $d[$key] ?? "";
-                // Khusus "pesan" gunakan nl2br, yang lain tidak
-                $tampilan = ($key === "pesan")
-                    ? nl2br(bersihkan($nilai))
-                    : bersihkan($nilai);
-            ?>
-            <p><strong><?= $judul ?>:</strong> <?= $tampilan ?></p>
-        <?php endforeach; ?>
-
-        <!-- "minat" ditangani terpisah karena nilainya berupa array -->
-        <p><strong>Topik yang Diminati:</strong>
-            <?= bersihkan(implode(", ", $d["minat"] ?? [])) ?>
-        </p>
-    </article>
-<?php endif; ?>
+			<article id="hasilKontak" class="submission-result" aria-live="polite">
+			  <h3>Data Kontak dari Basis Data</h3>
+			  <?php if (count($dataKontak) > 0): ?>
+			    <?php foreach ($dataKontak as $data): ?>
+			      <section>
+			        <p><strong>ID:</strong> <?= bersihkan($data["id"]); ?></p>
+			        <p><strong>Nama:</strong> <?= bersihkan($data["nama"]); ?></p>
+			        <p><strong>Email:</strong> <?= bersihkan($data["email"]); ?></p>
+			        <p><strong>Semester:</strong> <?= bersihkan($data["semester"]); ?></p>
+			        <p><strong>Tanggal Kunjungan:</strong>
+			          <?= bersihkan($data["tanggal"]); ?></p>
+			        <p><strong>Jenis Pesan:</strong>
+			          <?= bersihkan($data["jenis_pesan"]); ?></p>
+			        <p><strong>Topik yang Diminati:</strong>
+			          <?= bersihkan($data["minat"]); ?></p>
+			        <p><strong>Program Studi:</strong>
+			          <?= bersihkan($data["prodi"]); ?></p>
+			        <p><strong>Pesan:</strong>
+			          <?= nl2br(bersihkan($data["pesan"])); ?></p>
+			      </section>
+			    <?php endforeach; ?>
+			  <?php else: ?>
+			    <p>Belum ada data kontak yang tersimpan.</p>
+			  <?php endif; ?>
+			</article>
 		</section>
 	</main>
 
