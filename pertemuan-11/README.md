@@ -8,3 +8,4 @@ pada P11, yang saya lakukan adalah:
 4. membuat berkas koneksi.php di folder pertemuan-11, sejajar dengan index.php.
 5. menentukan parameter koneksi di koneksi.php, yaitu host localhost, username root, password kosong, dan database db_pwd_2611500071.
 6. menambahkan mysqli_report(MYSQLI_REPORT_OFF) supaya kegagalan koneksi bisa saya periksa sendiri dengan if.
+7. membuat koneksi PHP ke MySQL menggunakan mysqli_connect() dan menambahkan pengecekan, jika koneksi gagal muncul pesan "Koneksi ke basis data gagal."
