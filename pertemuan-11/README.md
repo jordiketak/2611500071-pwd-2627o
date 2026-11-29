@@ -20,3 +20,4 @@ pada P11, yang saya lakukan adalah:
 16. menentukan kueri SELECT * FROM tbl_kontak_2611500071 di index.php untuk mengambil semua data kontak.
 17. menjalankan kueri SELECT menggunakan mysqli_query() dan menyimpan hasilnya di variabel $hasil.
 18. menambahkan pengecekan kueri dan mengujinya dengan nama tabel yang salah, muncul "Kueri SELECT gagal dijalankan." Setelah nama tabel dikembalikan, halaman normal lagi.
+19. mengambil hasil kueri menggunakan mysqli_fetch_assoc() dengan perulangan while, lalu menyimpannya ke array $dataKontak.
