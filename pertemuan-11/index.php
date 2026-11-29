@@ -8,6 +8,11 @@ require_once("koneksi.php"); #P11
 $sql = "SELECT * FROM tbl_kontak_2611500071";
 $hasil = mysqli_query($koneksi, $sql);
 
+// P11: Memeriksa keberhasilan kueri SELECT.
+if (!$hasil) {
+  die("Kueri SELECT gagal dijalankan.");
+}
+
 echo "<p>hai disana</p>";
 echo "<script>alert('hai')</script>";
 echo bersihkan("<p>hai disana</p>");

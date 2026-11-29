@@ -18,3 +18,5 @@ pada P11, yang saya lakukan adalah:
 14. menguji halaman utama P11 di localhost, halaman bisa dibuka tanpa pesan koneksi gagal.
 15. mendokumentasikan hasil integrasi, index.php sudah memuat koneksi.php dengan require_once() dan halaman utama bisa diakses. Tidak ada error saat pengujian integrasi.
 16. menentukan kueri SELECT * FROM tbl_kontak_2611500071 di index.php untuk mengambil semua data kontak.
+17. menjalankan kueri SELECT menggunakan mysqli_query() dan menyimpan hasilnya di variabel $hasil.
+18. menambahkan pengecekan kueri dan mengujinya dengan nama tabel yang salah, muncul "Kueri SELECT gagal dijalankan." Setelah nama tabel dikembalikan, halaman normal lagi.
