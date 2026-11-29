@@ -19,6 +19,8 @@ while ($baris = mysqli_fetch_assoc($hasil)) {
   $dataKontak[] = $baris;
 }
 
+
+
 echo "<p>hai disana</p>";
 echo "<script>alert('hai')</script>";
 echo bersihkan("<p>hai disana</p>");
