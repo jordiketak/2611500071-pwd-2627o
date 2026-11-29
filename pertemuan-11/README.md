@@ -15,4 +15,4 @@ pada P11, yang saya lakukan adalah:
 11. menyiapkan pemuatan koneksi.php menggunakan require_once(), file koneksi.php sudah satu folder dengan index.php.
 12. memuat koneksi.php di index.php menggunakan require_once() setelah fungsi.php.
 13. memeriksa alur koneksi, koneksi.php dimuat di bagian atas index.php sehingga koneksi dijalankan lebih dulu. Jika gagal proses berhenti lewat die(), jika berhasil index.php dilanjutkan.
-14. 
+14. menguji halaman utama P11 di localhost, halaman bisa dibuka tanpa pesan koneksi gagal.
