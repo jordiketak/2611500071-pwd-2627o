@@ -4,4 +4,5 @@ pada P11, yang saya lakukan adalah:
 
 1. menyalin artefak pertemuan 10, sebagai baseline pertemuan 11 dan menguji tampilan  http://localhost/pwd/2611500071-pwd-2627o/pertemuan-11/ dimana hasilnya masih sama dengan bahan artefak pertemuan 10.
 2. menyiapkan direktori pertemuan 11 dan menjalankan Apache serta MySQL lewat Laragon, dimana file sudah lengkap dan halaman P11 bisa dibuka di browser.
-3. 
+3. memeriksa database db_pwd_2611500071 dan tabel tbl_kontak_2611500071 di phpMyAdmin, dimana tabel memiliki 9 kolom (id, nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan) dan datanya bisa ditampilkan.
+4. 
