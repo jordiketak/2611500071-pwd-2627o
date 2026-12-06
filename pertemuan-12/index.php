@@ -72,6 +72,33 @@ if (!in_array($prodi, ["SI", "TI"], true)) {
 if ($pesan === "" || strlen($pesan) > 300) {
   $errors[] = "Pesan harus diisi dan maksimal 300 karakter.";
 }
+
+$minatInput = $_POST["minat"] ?? [];
+$minatValid = [];
+
+if (is_array($minatInput)) {
+  foreach ($minatInput as $pilihan) {
+    if (is_string($pilihan) && in_array($pilihan, ["HTML", "CSS"], true)) {
+      $minatValid[] = $pilihan;
+    }
+  }
+}
+if (count($minatValid) === 0) {
+  $errors[] = "Pilih minimal satu topik yang diminati.";
+}
+
+$minat = implode(", ", $minatValid);
+
+$oldInput = [
+  "nama" => $nama,
+  "email" => $email,
+  "semester" => $semesterForm,
+  "tanggal" => $tanggal,
+  "jenis_pesan" => $jenisPesan,
+  "minat" => $minatValid,
+  "prodi" => $prodi,
+  "pesan" => $pesan
+];
   // Pemrosesan data formulir dilakukan di dalam blok ini.
 }
 
