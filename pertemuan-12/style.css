@@ -10,6 +10,7 @@ body {
     background-color: #eef2f7;
 }
 
+/* Header */
 header {
     background-color: #003366;
     color: #ffffff;
@@ -19,16 +20,43 @@ header {
 }
 
 header h1 {
-    margin: 0 0 16px;
+    margin: 0;
     font-size: 28px;
 }
 
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#navMenu {
+    display: none;
+}
+
+#navMenu.nav-open {
+    display: flex;
+    flex-direction: column;
+    margin-top: 16px;
+}
+
+.nav-toggle {
+    display: block;
+    border: none;
+    background: transparent;
+    color: #ffffff;
+    font-size: 1.8rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+/* Navigasi */
 nav ul {
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
     align-items: flex-start;
-    gap: 8px;
+    gap: 12px;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -40,18 +68,18 @@ nav a {
     text-decoration: none;
 }
 
+/* Layout utama */
 main {
     display: grid;
     grid-template-columns: 1fr;
     gap: 16px;
 }
 
-
-
 section {
     width: 100%;
 }
 
+/* Bagian Home */
 #home {
     background-color: #ffffff;
     border: 1px solid #d0d7de;
@@ -80,18 +108,19 @@ section {
     border: 1px solid #cbd5e1;
 }
 
+/* Bagian Tentang */
 #about {
     background-color: #ffffff;
     border: 1px solid #d0d7de;
     padding: 20px;
-    margin: 20px 0;
-    font-family: Arial, sans-serif;
+    margin: 0;
 }
 
 #about h2 {
     color: #003366;
     border-bottom: 2px solid #003366;
     padding-bottom: 6px;
+    margin-top: 0;
     margin-bottom: 16px;
 }
 
@@ -104,6 +133,7 @@ section {
     margin: 6px 0;
     padding: 6px 0;
     border-bottom: 1px solid #e6e6e6;
+    line-height: 1.5;
 }
 
 #about ol {
@@ -113,20 +143,19 @@ section {
     border: 1px solid #e6e6e6;
 }
 
-#contact,
-#rencana {
+/* Bagian Kontak */
+#contact {
     background-color: #f8fafc;
     border: 1px solid #cbd5e1;
     padding: 20px;
-    margin: 20px 0;
-    font-family: Arial, sans-serif;
+    margin: 0;
 }
 
-#contact h2,
-#rencana h2 {
+#contact h2 {
     color: #003366;
     border-bottom: 2px solid #003366;
     padding-bottom: 6px;
+    margin-top: 0;
     margin-bottom: 16px;
 }
 
@@ -134,13 +163,14 @@ section {
     margin: 12px 0;
 }
 
-#contact label,
-#rencana label {
+#contact label {
     color: #1f2937;
     font-weight: bold;
 }
 
 .input-form {
+    width: 100%;
+    max-width: 100%;
     background-color: #ffffff;
     color: #111827;
     font-family: Arial, sans-serif;
@@ -150,51 +180,18 @@ section {
     border: 1px solid #94a3b8;
 }
 
-#contact button,
-#rencana button {
+#contact textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+#contact button {
     background-color: #003366;
     color: #ffffff;
     font-weight: bold;
     padding: 8px 14px;
     margin: 8px 6px 0 0;
     border: 1px solid #003366;
-}
-
-#about {
-    margin: 0;
-}
-
-#about h2 {
-    margin-top: 0;
-}
-
-#about p {
-    line-height: 1.5;
-}
-
-#contact,
-#rencana {
-    margin: 0;
-}
-
-#contact h2,
-#rencana h2 {
-    margin-top: 0;
-}
-
-.input-form {
-    width: 100%;
-    max-width: 100%;
-}
-
-#contact textarea,
-#rencana textarea {
-    min-height: 80px;
-    resize: vertical;
-}
-
-#contact button,
-#rencana button {
     cursor: pointer;
 }
 
@@ -212,45 +209,33 @@ footer p {
     margin: 0;
 }
 
-/* Navigasi responsif (layar kecil) */
-.header-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+/* P12: Pesan hasil validasi formulir */
+.form-feedback-success {
+    padding: 12px 16px;
+    margin: 16px 0;
+    color: #166534;
+    background-color: #dcfce7;
+    border: 1px solid #86efac;
+    border-radius: 6px;
 }
 
-#navMenu {
-    display: none;
+.form-feedback-error {
+    padding: 12px 16px;
+    margin: 16px 0;
+    color: #991b1b;
+    background-color: #fee2e2;
+    border: 1px solid #fca5a5;
+    border-radius: 6px;
 }
 
-#navMenu.nav-open {
-    display: flex;
-    flex-direction: column;
-    margin-top: 16px;
+.form-feedback-error li {
+    margin-left: 20px;
 }
 
-.nav-toggle {
-    display: block;
-    border: none;
-    background: transparent;
-    color: #ffffff;
-    font-size: 1.8rem;
-    line-height: 1;
-    cursor: pointer;
-}
-
+/* Layout untuk viewport yang lebih lebar */
 @media (min-width: 768px) {
-    #navMenu {
-        display: flex;
-        flex-direction: row;
-    }
-
-    .nav-toggle {
-        display: none;
-    }
-
-    main {
-        grid-template-columns: 1fr 1fr;
+    nav {
+        margin-top: 16px;
     }
 
     nav ul {
@@ -260,56 +245,20 @@ footer p {
         gap: 16px;
     }
 
-    #contact,
-    #rencana {
+    main {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #contact {
         grid-column: 1 / -1;
     }
-}
 
-.form-feedback-error {
-    color: #c62828;
-}
+    #navMenu {
+        display: flex;
+        flex-direction: row;
+    }
 
-.form-feedback-success {
-    color: #2e7d32;
-}
-
-.rk-sukses {
-    padding: 8px 12px;
-    border-left: 4px solid #16a34a;
-    background: #f0fdf4;
-    color: #166534;
-}
-
-.rk-item {
-    margin: 12px 0;
-    padding: 12px;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-}
-
-.rk-badge {
-    display: inline-block;
-    padding: 2px 10px;
-    border-radius: 12px;
-    color: #fff;
-    background: #555;
-    font-size: 0.8rem;
-    vertical-align: middle;
-}
-
-.rk-akademik {
-    background: #2563eb;
-}
-
-.rk-organisasi {
-    background: #7c3aed;
-}
-
-.rk-olahraga {
-    background: #16a34a;
-}
-
-.rk-sosial {
-    background: #ea580c;
+    .nav-toggle {
+        display: none;
+    }
 }
