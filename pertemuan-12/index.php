@@ -4,6 +4,12 @@
 include("fungsi.php");
 require_once("koneksi.php"); #P11
 
+// P12: Mengambil dan memvalidasi data formulir.
+$errors = [];
+if ($_SERVER["REQUEST_METHOD"] === "POST") {
+  // Pemrosesan data formulir dilakukan di dalam blok ini.
+}
+
 // P11: Mengambil data kontak dari basis data menggunakan operasi READ.
 $sql = "SELECT * FROM tbl_kontak_2611500071";
 $hasil = mysqli_query($koneksi, $sql);
