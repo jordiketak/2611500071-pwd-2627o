@@ -295,6 +295,13 @@ $oldInput = $_SESSION["old_input"] ?? [];
 unset($_SESSION["form_errors"]);
 unset($_SESSION["status_validasi"]);
 unset($_SESSION["old_input"]);
+
+// P13: Menentukan mode formulir dan status record.
+$modeEdit = isset($_GET["id"]);
+$recordDitemukan = ($dataEdit !== null);
+
+// Menentukan sumber nilai awal formulir.
+$nilaiForm = $recordDitemukan ? $dataEdit : $oldInput;
 ?>
 <!doctype html>
 <html lang="id">
@@ -499,7 +506,7 @@ unset($_SESSION["old_input"]);
 
 				<button type="submit">Kirim</button>
 				<button type="reset">Batal</button>
-				<p class="form-feedback" data-form-Proses pengambilan satu recordfeedback aria-live="polite"></p>
+				<p class="form-feedback" data-form-feedback aria-live="polite"></p>
 			</form>
 			<?php if (isset($_GET["id"])): ?>
   <p><?= bersihkan($pesanEdit); ?></p>
