@@ -78,7 +78,38 @@ if (isset($_GET["id"])) {
   if ($idValid === false) {
     $pesanEdit = "ID data tidak valid.";
   } else {
-    // Proses pengambilan satu record berdasarkan ID.
+        // P13: Mengambil satu record berdasarkan ID.
+    $sqlEdit = "SELECT * FROM tbl_kontak_2611500071 WHERE id = ?";
+
+    $stmtEdit = mysqli_prepare($koneksi, $sqlEdit);
+
+    if (!$stmtEdit) {
+      $pesanEdit = "Kueri pengambilan data gagal disiapkan.";
+    } else {
+      mysqli_stmt_bind_param($stmtEdit, "i", $idValid);
+
+      if (!mysqli_stmt_execute($stmtEdit)) {
+        $pesanEdit = "Kueri pengambilan data gagal dijalankan.";
+      } else {
+        $hasilEdit = mysqli_stmt_get_result($stmtEdit);
+
+        if ($hasilEdit === false) {
+          $pesanEdit = "Hasil pengambilan data gagal dibaca.";
+        } else {
+          $dataEdit = mysqli_fetch_assoc($hasilEdit);
+
+          if ($dataEdit === null) {
+            $pesanEdit = "Data dengan ID tersebut tidak ditemukan.";
+          } else {
+            $pesanEdit = "Data berhasil ditemukan.";
+          }
+
+          mysqli_free_result($hasilEdit);
+        }
+
+        mysqli_stmt_close($stmtEdit);
+      }
+    }
   }
 }
 
@@ -468,7 +499,7 @@ unset($_SESSION["old_input"]);
 
 				<button type="submit">Kirim</button>
 				<button type="reset">Batal</button>
-				<p class="form-feedback" data-form-feedback aria-live="polite"></p>
+				<p class="form-feedback" data-form-Proses pengambilan satu recordfeedback aria-live="polite"></p>
 			</form>
 			<?php if (isset($_GET["id"])): ?>
   <p><?= bersihkan($pesanEdit); ?></p>
