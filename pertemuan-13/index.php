@@ -61,6 +61,26 @@ $dataKontak = [];
 while ($baris = mysqli_fetch_assoc($hasil)) {
   $dataKontak[] = $baris;
 }
+// P13: Menerima dan memvalidasi ID record melalui GET.
+$pesanEdit = "";
+$dataEdit = null;
+
+if (isset($_GET["id"])) {
+  // Memastikan parameter ID berupa teks.
+  $idInput = is_string($_GET["id"]) ? trim($_GET["id"]) : "";
+    // Memvalidasi ID sebagai bilangan bulat positif.
+  $idValid = filter_var(
+    $idInput,
+    FILTER_VALIDATE_INT,
+    ["options" => ["min_range" => 1]]
+  );
+
+  if ($idValid === false) {
+    $pesanEdit = "ID data tidak valid.";
+  } else {
+    // Proses pengambilan satu record berdasarkan ID.
+  }
+}
 
 // P12: Mengambil dan memvalidasi data formulir.
 $errors = [];
@@ -450,6 +470,9 @@ unset($_SESSION["old_input"]);
 				<button type="reset">Batal</button>
 				<p class="form-feedback" data-form-feedback aria-live="polite"></p>
 			</form>
+			<?php if (isset($_GET["id"])): ?>
+  <p><?= bersihkan($pesanEdit); ?></p>
+<?php endif; ?>
 
 			<article id="hasilKontak" class="submission-result" aria-live="polite">
 			  <h3>Data Kontak dari Basis Data</h3>

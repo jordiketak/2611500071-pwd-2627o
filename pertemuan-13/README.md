@@ -6,4 +6,6 @@ pada P13, yang saya lakukan adalah:
 2. menjalankan Laragon dengan klik Start All, hasilnya Apache dan MySQL sudah started.
 3. cek phpMyAdmin, database db_pwd_2611500071 dan tabel tbl_kontak_2611500071 ada, 9 kolom, id primary key auto_increment, data di Browse masih ada.
 4. menambahkan tautan Edit di tiap data kontak pada halaman READ, bentuknya index.php?id=<id>#contact, id diambil dari $data["id"] pakai bersihkan().
-5. menguji tautan Edit: klik Edit pada data ID ... URL jadi index.php?id=...#contact, lalu klik Edit pada data ID ... URL jadi index.php?id=...#contact. nilai id di URL sesuai dengan ID data yang dipilih dan tampilan diarahkan ke bagian formulir Kontak. hasilnya berhasil.
+5. menguji tautan Edit: klik Edit pada data ID 2 URL jadi index.php?id=2#contact, lalu klik Edit pada data ID 3 URL jadi index.php?id=3#contact. nilai id di URL sesuai dengan ID data yang dipilih dan tampilan diarahkan ke bagian formulir Kontak. hasilnya berhasil.
+6. menambahkan penerimaan parameter id lewat $_GET["id"] di index.php (isset, is_string, trim) dan validasi pakai filter_var FILTER_VALIDATE_INT dengan min_range 1. kalau id tidak valid, $pesanEdit diisi "ID data tidak valid." dan ditampilkan di bawah form Kontak pakai bersihkan().
+7. menguji validasi id: id valid (klik Edit, contoh id=2) tidak muncul pesan kesalahan, id=abc muncul "ID data tidak valid." karena bukan bilangan bulat, id=0 muncul "ID data tidak valid." karena di bawah batas minimal 1. hasilnya berhasil.
