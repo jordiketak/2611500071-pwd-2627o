@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Nov 29, 2026 at 04:39 PM
+-- Generation Time: Dec 07, 2026 at 03:01 AM
 -- Server version: 8.0.30
 -- PHP Version: 8.1.10
 
@@ -44,7 +44,14 @@ CREATE TABLE `tbl_kontak_2611500071` (
 --
 
 INSERT INTO `tbl_kontak_2611500071` (`id`, `nama`, `email`, `semester`, `tanggal`, `jenis_pesan`, `minat`, `prodi`, `pesan`) VALUES
-(1, 'Jordi Prayuda', 'jordi@gmail.com', 2, '2026-11-20', 'saran', 'HTML, CSS', 'TI', 'Halo, ini data contoh P10');
+(1, 'Jordi Prayuda', 'jordi@gmail.com', 2, '2026-11-20', 'saran', 'HTML, CSS', 'TI', 'Halo, ini data contoh P10'),
+(2, 'Jordi Prayuda', 'jordibly@gmail.com', 2, '2026-12-06', 'saran', 'HTML', 'TI', 'aku mau nasi padang'),
+(3, 'Jordi Prayuda', 'jordi@gmail.com', 14, '2026-12-06', 'pertanyaan', 'HTML, CSS', 'TI', 'mabar sampe mampus'),
+(4, 'Jordi Prayuda', 'jordi@gmail.com', 2, '2026-12-13', 'pertanyaan', 'CSS', 'TI', 'vftftf'),
+(5, 'Jordi Prayuda', 'jordi@gmail.com', 2, '2026-02-20', 'pertanyaan', 'HTML', 'TI', 'jbhgg'),
+(6, 'Jordi Prayuda', 'jordi@gmail.com', 2, '2026-12-06', 'pertanyaan', 'HTML, CSS', 'TI', 'yahaha hayuk mending mabar'),
+(7, 'Jordi Prayuda', 'jordi@gmail.com', 2, '2026-12-06', 'pertanyaan', 'HTML, CSS', 'TI', 'ff game burik'),
+(8, 'Jordi Prayuda', 'jordibly@gmail.com', 2, '2026-12-06', 'saran', 'HTML', 'TI', 'aku mau nasi padang');
 
 --
 -- Indexes for dumped tables
@@ -64,7 +71,7 @@ ALTER TABLE `tbl_kontak_2611500071`
 -- AUTO_INCREMENT for table `tbl_kontak_2611500071`
 --
 ALTER TABLE `tbl_kontak_2611500071`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
