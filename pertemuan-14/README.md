@@ -78,3 +78,29 @@ Struktur direktori pertemuan-14 sudah sesuai dengan susunan di modul, Apache dan
 **Catatan kendala:**
 
 Tidak ada
+## B.3 Pemeriksaan Basis Data dan Tabel Kontak
+
+- Nama basis data: `db_pwd_2611500071`
+- Nama tabel: `tbl_kontak_2611500071`
+- Atribut primary key: `id`
+- Tipe data `id`: INT
+- `AUTO_INCREMENT`: Ya
+- Record kontak tersedia di tab Browse untuk data uji
+
+**Hasil pemeriksaan:**
+
+- Basis data tersedia: Ya
+- Tabel kontak tersedia: Ya
+- Struktur atribut sesuai: Ya (9 kolom: id, nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan)
+- Primary key dan `AUTO_INCREMENT` sesuai: Ya
+- Record kontak tersedia: Ya
+
+**Catatan hasil pemeriksaan:**
+
+Basis data dan tabel kontak dari P13 masih ada dan tidak perlu diimpor ulang. Struktur tabel sesuai, dan record di tab Browse bisa dipakai sebagai data uji untuk UPDATE.
+
+**Status pemeriksaan:** Berhasil
+
+**Catatan kendala:**
+
+Tidak ada
