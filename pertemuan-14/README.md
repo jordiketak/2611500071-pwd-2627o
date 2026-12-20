@@ -140,3 +140,38 @@ Pada P14 formulir edit mengirim data lewat POST bersama aksi "update" dan id rec
 Pada mode edit (index.php?id=2#contact) formulir terisi data lama dan masih memakai onsubmit="return false;" jadi belum bisa mengirim perubahan. Pada mode tambah tombol Kirim dan Batal tetap tampil.
 
 **Status pemeriksaan:** Selesai
+## D.2 Mengaktifkan Pengiriman Formulir Edit
+
+- Berkas: `index.php`
+- Lokasi perubahan: Elemen pembuka `#contactForm`
+- Metode pengiriman: `POST`
+- Atribut `onsubmit="return false;"`: Sudah dihapus
+
+**Hasil pemeriksaan aktual:**
+
+Kondisi onsubmit="return false;" pada tag form sudah dihapus, class form-edit/form-tambah dan data-validation="contact" untuk mode tambah tetap dipertahankan.
+
+**Status:** Selesai
+
+**Catatan:** Pengiriman formulir telah diaktifkan. Informasi aksi dan primary key akan ditambahkan pada tahap berikutnya.
+## D.3 Menambahkan Aksi Formulir dan Primary Key
+
+- Berkas: `index.php`
+- Lokasi penambahan: Setelah elemen pembuka `<form>` di dalam #contactForm (di file saya `form-feedback` letaknya lebih bawah, jadi ditaruh langsung setelah tag form).
+- Input tersembunyi `aksi`: Sudah ditambahkan
+- Input tersembunyi `id` pada mode edit: Sudah ditambahkan
+
+**Hasil pemeriksaan formulir edit:**
+
+- Nilai `aksi`: update
+- Nilai `id`: 2 (record yang diperiksa)
+
+**Hasil pemeriksaan formulir tambah:**
+
+- Nilai `aksi`: tambah
+
+**Status:** Selesai
+
+**Catatan kendala:**
+
+Tidak ada
