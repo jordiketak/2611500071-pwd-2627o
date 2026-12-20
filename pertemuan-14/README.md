@@ -3,7 +3,7 @@
 - Mata kuliah: Pemrograman Web Dasar
 - Pertemuan: 14
 - Topik: CRUD – UPDATE II: Validasi dan Penyimpanan Perubahan Data
-- Direktori pengembangan: `pertemuan - 14/`
+- Direktori pengembangan: `pertemuan-14/`
 - Baseline: Kode final P13
 ## Ruang Lingkup P14
 Pengembangan P14 melanjutkan aplikasi P13 dengan menambahkan proses validasi dan penyimpanan
@@ -26,7 +26,7 @@ P14.
 - Status: Ruang lingkup pengembangan telah dipahami.
 - Perubahan kode: Belum dilakukan pada tahap ini.
 ## B.1 Pemeriksaan Artefak P13
-- Direktori sumber: `pertemuan - 13/`
+- Direktori sumber: `pertemuan-13/`
 - Status aplikasi: [Dapat dijalankan]
 - Tampilan profil dan navigasi: [Berfungsi]
 - Fitur READ: [Data berhasil ditampilkan]
@@ -37,3 +37,44 @@ P14.
 **Status pemeriksaan:** [Berhasil]
 **Catatan kendala:**
 [tidak ada kendala]
+## B.2 Pemeriksaan Struktur Direktori dan Lingkungan Pengembangan
+
+**Lokasi direktori proyek:**
+
+`C:\laragon\www\pwd\2611500071-pwd-2627o\pertemuan-14\`
+
+**Hasil pemeriksaan struktur direktori:**
+
+- `index.php`: Tersedia
+- `fungsi.php`: Tersedia
+- `koneksi.php`: Tersedia
+- `script.js`: Tersedia
+- `style.css`: Tersedia
+- `README.md`: Tersedia
+- `db_pwd_2611500071.sql`: Belum ada, akan dibuat lewat ekspor di akhir P14
+- Direktori `img/` dan berkas `foto-profil.jpg`: Tersedia
+
+**Hasil pemeriksaan layanan:**
+
+- Apache: Berjalan
+- MySQL: Berjalan
+
+**Alamat aplikasi P14:**
+
+`http://localhost/pwd/2611500071-pwd-2627o/pertemuan-14/`
+
+**Hasil pengujian aplikasi:**
+
+- Halaman utama: Dapat diakses
+- Tampilan profil dan navigasi: Sesuai
+- Penyajian data kontak: Data berhasil ditampilkan
+
+**Catatan hasil pemeriksaan:**
+
+Struktur direktori pertemuan-14 sudah sesuai dengan susunan di modul, Apache dan MySQL berjalan, dan aplikasi P14 dapat diakses melalui localhost dengan tampilan yang sama seperti P13.
+
+**Status pemeriksaan:** Berhasil
+
+**Catatan kendala:**
+
+Tidak ada
